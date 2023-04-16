@@ -1,6 +1,6 @@
 Sometimes you want to send additional information along with the data. For example, in dynamic forms. Meta comes into play here:
 
-### withMeta( array|Closure $meta )
+### withMeta (array|Closure $meta)
 ```php
   return apiful($user)->withMeta(['labels' => $labels, 'default_values' => $defaultValues]);
 ```
