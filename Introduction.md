@@ -32,6 +32,13 @@ And the response is this:
 
 ```composer require prodemmi/laravel-apiful```
 
+# Publish
+
+By default apiful uses entity messages in lang files. To change these messages you could publish and change apiful lang by this command:
+
+```shell
+php artisan vendor:publish --tag="apiful-lang"
+```
 # Usage
 
 Types of responses are:
