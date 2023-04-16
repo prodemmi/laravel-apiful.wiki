@@ -1,5 +1,3 @@
-# Introduction
-
 Sometimes you need to send your API responses in a special format.
 
 ```php
